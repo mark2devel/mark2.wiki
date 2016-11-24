@@ -21,9 +21,9 @@
 
 mark2 is a minecraft server wrapper, written in python and twisted. It aims to be *the* definitive wrapper, providing a rich feature-set and a powerful plugin interface. It has no requirement on craftbukkit.
 
-See [INSTALL.md](INSTALL.md) for requirements and installation instructions
+See [Install](https://github.com/gsand/mark2/wiki/Install) for requirements and installation instructions.
 
-See [Usage](https://github.com/gsand/mark2/wiki/Usage) for details on how to use mark2
+See [Usage](https://github.com/gsand/mark2/wiki/Usage) for details on how to use mark2.
 
 ## features
 
