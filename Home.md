@@ -29,9 +29,9 @@ See [Install](https://github.com/gsand/mark2/wiki/Install) for requirements and 
 
 See [Usage](https://github.com/gsand/mark2/wiki/Usage) for details on how to use mark2.
 
-Want to contribute or are just curious how mark2 works? See the [Contribution Guide](CONTRIBUTING.md).
+Want to contribute or are just curious how mark2 works? See the [Contribution Guide](https://github.com/gsand/mark2/wiki/Contributing).
 
-See the [Event Documentation](CONTRIBUTING.md#event-documentation) for details on mark2 events.
+See the [Event Documentation](https://github.com/gsand/mark2/wiki/Contributing#event-documentation) for details on mark2 events.
 
 ## Features
 
