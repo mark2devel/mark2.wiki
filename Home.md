@@ -1,5 +1,8 @@
 # Welcome to the mark2 wiki!
 
+[![Discord](https://img.shields.io/discord/872557175095037983?label=Join%20the%20Discord&logo=discord&style=for-the-badge)](https://discord.gg/HCvqE6TdXY)  
+![GitHub last commit](https://img.shields.io/github/last-commit/gsand/mark2?label=Last%20Commit&logo=github&style=for-the-badge)
+
      mark2  server01  server02                                        user
     ┌────────────── server01 ──────────────┐┌─────────── stats ───────────┐
     │2015-06-04 13:55:34 | Server          ││cpu: 0.20%                   │
@@ -19,20 +22,25 @@
     └──────────────────────────────────────┘└─────────────────────────────┘
      >
 
-mark2 is a minecraft server wrapper, written in python and twisted. It aims to be *the* definitive wrapper, providing a rich feature-set and a powerful plugin interface. It has no requirement on craftbukkit.
+mark2 is a minecraft server wrapper, written in python and twisted. It aims to be *the* definitive wrapper, providing a
+rich feature-set and a powerful plugin interface. It has no requirement on craftbukkit.
 
-See [Install](https://github.com/gsand/mark2/wiki/Install) for requirements and installation instructions.
+See [Install](https://github.com/gsand/mark2/wiki/Install) for requirements and installation instructions
 
 See [Usage](https://github.com/gsand/mark2/wiki/Usage) for details on how to use mark2.
 
-## features
+Want to contribute or are just curious how mark2 works? See the [Contribution Guide](CONTRIBUTING.md).
+
+See the [Event Documentation](CONTRIBUTING.md#event-documentation) for details on mark2 events.
+
+## Features
 
 * Your server runs in the background
 * Multiple users can attach at once, with their own local prompt and command buffer
 * Built in monitoring using cpu, memory, players and connectivity
 * Rich screen/tmux-like client with built-in monitoring, tab-complete, command history, etc
 
-## plugins
+## Plugins
 
 * Powerful scheduling plugin, with a cron-like syntax. You can hook onto events like `@serverstopped` to run a
   cartograph, or run `save` on an interval
@@ -43,6 +51,4 @@ See [Usage](https://github.com/gsand/mark2/wiki/Usage) for details on how to use
 * Read an RSS feed (such as a subreddit feed) and announce new entries in-game
 * Back up your map and server log when the server stops
 * Print a random message at an interval, e.g. '[SERVER] Lock your chests with /lock'
-* Respond to user commands, e.g. '<Notch> !teamspeak' could `msg Notch Join our teamspeak server at xyz.com`
-
-This will be completed in a few days. eta: 09/20/16
+* Respond to user commands, e.g. '\<Notch> !teamspeak' could `msg Notch Join our teamspeak server at xyz.com`
